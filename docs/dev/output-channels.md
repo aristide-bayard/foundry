@@ -186,8 +186,8 @@ made the failed request and the failure caused the revert; they then also
 include the revert's `data` and `reason`.
 
 With `--broadcast`, an `rpc.*` failure can happen after some transactions were
-sent. Running the script again then sends them again; continue with `--resume`
-instead.
+sent. Running the script again then refuses until you continue with `--resume`;
+`--start-fresh` sends them again.
 
 Commands not listed here have not been classified yet — please open an issue or
 PR before relying on their stdout format.
